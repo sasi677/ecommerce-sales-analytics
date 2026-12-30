@@ -1,0 +1,1 @@
+Raw rows: 5100 | Clean rows: 5000 | Prices filled: 150

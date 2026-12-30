@@ -1,0 +1,39 @@
+
+== monthly_revenue ==
+  month   revenue  growth_pct
+2025-01 1387480.0         NaN
+2025-02 1397323.0         0.7
+2025-03 1411518.0         1.0
+2025-04 1573309.0        11.5
+2025-05 1516419.0        -3.6
+2025-06 1502708.0        -0.9
+2025-07 1369657.0        -8.9
+2025-08 1441439.0         5.2
+2025-09 1665145.0        15.5
+2025-10 1762623.0         5.9
+2025-11 1515364.0       -14.0
+2025-12 1434988.0        -5.3
+
+== category_revenue ==
+   category   revenue  orders
+    Grocery 3731305.0    1007
+Electronics 3726647.0    1002
+    Fashion 3523274.0     976
+     Beauty 3515486.0    1027
+       Home 3481262.0     988
+
+== city_return_rate ==
+     city  return_pct  cancel_pct
+  Chennai        10.6         6.3
+Hyderabad        10.1         5.9
+Bengaluru         9.9         6.8
+   Mumbai         8.9         6.9
+     Pune         8.1         5.3
+
+== top_category_by_city ==
+     city    category   revenue
+Bengaluru     Grocery  626791.0
+  Chennai Electronics  701757.0
+Hyderabad     Grocery 1293076.0
+   Mumbai     Grocery  636380.0
+     Pune Electronics  745664.0

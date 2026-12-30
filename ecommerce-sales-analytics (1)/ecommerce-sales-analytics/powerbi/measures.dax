@@ -1,0 +1,5 @@
+Total Revenue = SUM(clean_orders[revenue])
+Total Orders = DISTINCTCOUNT(clean_orders[order_id])
+Delivered Orders = CALCULATE([Total Orders], clean_orders[status] = "Delivered")
+Avg Order Value = DIVIDE([Total Revenue], [Delivered Orders])
+Return Rate = DIVIDE(CALCULATE([Total Orders], clean_orders[status] = "Returned"), [Total Orders])
